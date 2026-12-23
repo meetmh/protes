@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keep class com.kinetix.ai.editor.data.model.** { *; }
+-keep class kotlinx.serialization.** { *; }
